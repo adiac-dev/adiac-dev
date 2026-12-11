@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi, I'm Ady 👋
 
-<!--
-**adiac-dev/adiac-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+SRE / Platform Engineer. I work on **Prometheus, Kubernetes and OpenShift**, mostly in **regulated and air-gapped environments**, where you can't just "add a SaaS".
 
-Here are some ideas to get you started:
+I build small, sharp tools for the problems on-call engineers actually have.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### What I'm building
+
+🔔 **[alert-tuner](https://github.com/adiac-dev/alert-tuner)**: stop guessing alert thresholds. Replays your Prometheus alerting rules over real history and tells you which threshold + `for:` would have caught your incidents with the least noise.
+
+#### Background
+
+Kubernetes · OpenShift · Prometheus / Grafana / Alertmanager · Ansible · cloud-init · Go & Jinja templating · Python · Linux
+
+#### Get in touch
+
+Drowning in alerts, or running observability somewhere air-gapped? I'm happy to talk.
+
+📫 [LinkedIn](LINKEDIN_URL) · ✉️ YOUR_EMAIL
