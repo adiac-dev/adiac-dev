@@ -16,4 +16,4 @@ Kubernetes · OpenShift · Prometheus / Grafana / Alertmanager · Ansible · clo
 
 Drowning in alerts, or running observability somewhere air-gapped? I'm happy to talk.
 
-📫 [LinkedIn](LINKEDIN_URL) · ✉️ [](adyacoca123@gmail.com)
+📫 [LinkedIn](LINKEDIN_URL) · ✉️ [adyacoca123@gmail.com](adyacoca123@gmail.com)
